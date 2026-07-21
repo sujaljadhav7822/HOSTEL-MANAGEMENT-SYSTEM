@@ -1,0 +1,26 @@
+package HOSTEL.MANAGEMENT.SYSTEM;
+
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.Statement;
+
+public class conection {
+
+    Connection connection;
+    Statement statement ;
+
+    public conection(){
+        try{
+            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/mithila","root","root");
+            statement = connection.createStatement();
+
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+
+    }
+
+
+}
